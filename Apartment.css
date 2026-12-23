@@ -2,19 +2,25 @@
 body{
   margin:0;
   padding:0;
+  min-width:1200px;
 }
  body, button, input, select, textarea {
   font-family: 'Outfit', sans-serif;
   letter-spacing: 0.16px;
 }
 
+img { max-width: 100%; height: auto; } 
+
+
 
   .container-div{
     display:flex;
     justify-content: space-between;
-     padding-top:10px ;
+     padding-top:10px;
+     flex-wrap: nowrap;
     align-items:center;
     border: none;
+    margin:0;
   }
 
    .logo{
@@ -54,6 +60,7 @@ body{
     text-decoration-line:none ;
     text-decoration-style: solid ;
     font-weight: 700;
+    font-size: 16px;
   }
      
    .add-property:hover{
@@ -73,11 +80,9 @@ body{
     background-size: cover;
     background-repeat:no-repeat;
      /* width:100%; */
-     min-height: 70vh;
+     min-height: 400px;
      display:block;
      text-align: center;
-     /* border: none; */
-     /* opacity: 300; */
 
   }
 
@@ -146,9 +151,6 @@ body{
      font-size: 30px;
    }
     
-   .houseone-image{
-    width: 90px;
-   }
 
    .container-wrapper {
   display: grid;
@@ -309,45 +311,6 @@ body{
    background-color: #e5e5e5;
    margin-top: 40px;
  }
-
-* { box-sizing: border-box; }
-img { max-width: 100%; }
-
-.menu-toggle { display: none; }
-.nav-links { display: flex; align-items: center; gap: 20px; }
-#Headernav { height: auto; }
-.container-div { padding: 10px 20px; flex-wrap: wrap; }
-.Maintitle { line-height: 1.2; }
-
-/* Tablet */
-@media (max-width: 1024px) {
-  .container-wrapper { grid-template-columns: repeat(2, 1fr); }
-}
-
-/* Phone */
-@media (max-width: 768px) {
-  .menu-toggle { display: block; }
-  .nav-links { display: none; width: 100%; }
-  .nav-links.open { display: flex; flex-direction: column; padding: 15px 0; }
-
-  .Maintitle { font-size: 32px; margin: 60px 15px 0; }
-  #firstinput { width: 90%; }
-  .explore-header { font-size: 24px; padding: 0 15px; }
-
-  .container-wrapper,
-  .sec-section-widget,
-  .third-section-content {
-    grid-template-columns: 1fr;
-  }
-
-  .sec-section-widget,
-  .third-section-content {
-    margin: 20px 15px 0;
-    padding: 0;
-  }
-
-  .secsection-container { padding: 0 15px; }
-}
 
  .thirdsec-wrapper{
   text-align: center;
